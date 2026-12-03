@@ -1,0 +1,1178 @@
+{
+ "actualizado": "2026-12-03T15:31:00+00:00",
+ "tiendas": {
+  "Mercadona": {
+   "actualizado": "2026-12-03T15:31:00+00:00",
+   "productos": 40,
+   "ok": true
+  },
+  "Dia": {
+   "actualizado": "2026-12-03T15:31:00+00:00",
+   "productos": 40,
+   "ok": true
+  }
+ },
+ "nota": "Precios normalizados a la cantidad de referencia de cada producto (opción más barata que cumple los filtros).",
+ "productos": [
+  {
+   "id": "leche-entera",
+   "nombre": "Leche entera",
+   "categoria": "Lácteos",
+   "emoji": "🥛",
+   "unidad": "L",
+   "ref": 1,
+   "ref_txt": "1 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.96,
+     "precio_base": 0.96,
+     "producto": "Leche entera Hacendado",
+     "precio_envase": 5.76,
+     "formato": "Pack-6 6 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/10379/leche-entera-hacendado-pack-6"
+    },
+    "Dia": {
+     "precio": 0.96,
+     "precio_base": 0.96,
+     "producto": "Leche entera Dia Láctea pack 6 x 1 L",
+     "precio_envase": 5.76,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/608P6"
+    }
+   }
+  },
+  {
+   "id": "leche-semi",
+   "nombre": "Leche semidesnatada",
+   "categoria": "Lácteos",
+   "emoji": "🥛",
+   "unidad": "L",
+   "ref": 1,
+   "ref_txt": "1 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.83,
+     "precio_base": 0.83,
+     "producto": "Leche semidesnatada Hacendado",
+     "precio_envase": 4.98,
+     "formato": "6 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/10381/leche-semidesnatada-hacendado-pack-6"
+    },
+    "Dia": {
+     "precio": 0.83,
+     "precio_base": 0.83,
+     "producto": "Leche semidesnatada Dia Láctea pack 6 x 1 L",
+     "precio_envase": 4.98,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/huevos-leche-y-mantequilla/leche/p/504P6"
+    }
+   }
+  },
+  {
+   "id": "yogur-natural",
+   "nombre": "Yogur natural",
+   "categoria": "Lácteos",
+   "emoji": "🥣",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.67,
+     "precio_base": 1.334,
+     "producto": "Yogur natural Hacendado",
+     "precio_envase": 1.0,
+     "formato": "Pack-6 0.75 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/22313/yogur-natural-hacendado-pack-6"
+    },
+    "Dia": {
+     "precio": 0.67,
+     "precio_base": 1.33,
+     "producto": "Yogur natural Dia Láctea 6 x 125 g",
+     "precio_envase": 1.0,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/yogures-y-postres/naturales-y-desnatados/p/310847"
+    }
+   }
+  },
+  {
+   "id": "mantequilla",
+   "nombre": "Mantequilla",
+   "categoria": "Lácteos",
+   "emoji": "🧈",
+   "unidad": "kg",
+   "ref": 0.25,
+   "ref_txt": "250 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.05,
+     "precio_base": 8.2,
+     "producto": "Mantequilla sin sal añadida Hacendado",
+     "precio_envase": 2.05,
+     "formato": "Pastilla 0.25 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla"
+    },
+    "Dia": {
+     "precio": 2.05,
+     "precio_base": 8.2,
+     "producto": "Mantequilla sin sal Dia Láctea 250 g",
+     "precio_envase": 2.05,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/huevos-leche-y-mantequilla/mantequilla-y-margarina/p/268201"
+    }
+   }
+  },
+  {
+   "id": "queso-rallado",
+   "nombre": "Queso rallado",
+   "categoria": "Lácteos",
+   "emoji": "🧀",
+   "unidad": "kg",
+   "ref": 0.2,
+   "ref_txt": "200 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.95,
+     "precio_base": 4.75,
+     "producto": "Queso rallado especial fundir mezcla Hacendado",
+     "precio_envase": 1.9,
+     "formato": "Paquete 0.4 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/23622/queso-rallado-especial-fundir-mezcla-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 1.45,
+     "precio_base": 7.25,
+     "producto": "Queso rallado para gratinar Dia Láctea 200 g",
+     "precio_envase": 1.45,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/quesos/rallado/p/20423"
+    }
+   }
+  },
+  {
+   "id": "huevos",
+   "nombre": "Huevos",
+   "categoria": "Huevos",
+   "emoji": "🥚",
+   "unidad": "ud",
+   "ref": 12,
+   "ref_txt": "docena",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.62,
+     "precio_base": 0.219,
+     "producto": "Huevos",
+     "precio_envase": 5.25,
+     "formato": "Paquete 24 ud",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/30167/huevos-tamanos-diferentes-paquete"
+    },
+    "Dia": {
+     "precio": 2.63,
+     "precio_base": 0.219,
+     "producto": "Huevos medianos M Dia 24 unidades",
+     "precio_envase": 5.25,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/huevos-leche-y-mantequilla/huevos/p/274009"
+    }
+   }
+  },
+  {
+   "id": "pan-molde",
+   "nombre": "Pan de molde",
+   "categoria": "Panadería",
+   "emoji": "🍞",
+   "unidad": "kg",
+   "ref": 0.45,
+   "ref_txt": "450 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.63,
+     "precio_base": 1.403,
+     "producto": "Pan de molde blanco familiar Hacendado",
+     "precio_envase": 1.15,
+     "formato": "Paquete 0.82 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/83867/pan-molde-blanco-familiar-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.63,
+     "precio_base": 1.4,
+     "producto": "Pan de molde blanco El Molino de Dia 820 g",
+     "precio_envase": 1.15,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/panaderia/pan-de-molde-y-especiales/p/77955"
+    }
+   }
+  },
+  {
+   "id": "aceite-oliva-ve",
+   "nombre": "Aceite de oliva virgen extra",
+   "categoria": "Despensa",
+   "emoji": "🫒",
+   "unidad": "L",
+   "ref": 1,
+   "ref_txt": "1 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 3.5,
+     "precio_base": 3.5,
+     "producto": "Aceite de oliva virgen extra Hacendado",
+     "precio_envase": 17.5,
+     "formato": "Garrafa 5 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa"
+    },
+    "Dia": {
+     "precio": 3.9,
+     "precio_base": 3.9,
+     "producto": "Aceite de oliva virgen extra Dia La Almazara del Olivar 3 L",
+     "precio_envase": 11.7,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/266129"
+    }
+   }
+  },
+  {
+   "id": "aceite-girasol",
+   "nombre": "Aceite de girasol",
+   "categoria": "Despensa",
+   "emoji": "🌻",
+   "unidad": "L",
+   "ref": 1,
+   "ref_txt": "1 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.72,
+     "precio_base": 1.72,
+     "producto": "Aceite de girasol refinado 0,2º Hacendado",
+     "precio_envase": 8.6,
+     "formato": "Garrafa 5 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/4041/aceite-girasol-refinado-02o-hacendado-garrafa"
+    },
+    "Dia": {
+     "precio": 1.72,
+     "precio_base": 1.72,
+     "producto": "Aceite refinado de girasol Diasol 5 L",
+     "precio_envase": 8.6,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/aceites-salsas-y-especias/aceites/p/49894"
+    }
+   }
+  },
+  {
+   "id": "arroz",
+   "nombre": "Arroz redondo",
+   "categoria": "Despensa",
+   "emoji": "🍚",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.15,
+     "precio_base": 1.15,
+     "producto": "Arroz redondo Hacendado",
+     "precio_envase": 1.15,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/5044/arroz-redondo-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 1.6,
+     "precio_base": 1.6,
+     "producto": "Arroz redondo J.Sendra Dia Arrozona 1 Kg",
+     "precio_envase": 1.6,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/arroz-pastas-y-legumbres/arroz/p/310496"
+    }
+   }
+  },
+  {
+   "id": "espaguetis",
+   "nombre": "Espaguetis",
+   "categoria": "Despensa",
+   "emoji": "🍝",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.6,
+     "precio_base": 1.2,
+     "producto": "Spaghetti Hacendado",
+     "precio_envase": 1.2,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/6245/spaghetti-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.6,
+     "precio_base": 1.2,
+     "producto": "Espagueti Dia Al Diante 1 Kg",
+     "precio_envase": 1.2,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas/p/52208"
+    }
+   }
+  },
+  {
+   "id": "macarrones",
+   "nombre": "Macarrones",
+   "categoria": "Despensa",
+   "emoji": "🍝",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.6,
+     "precio_base": 1.2,
+     "producto": "Macarrón Hacendado",
+     "precio_envase": 1.2,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/6250/macarron-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.6,
+     "precio_base": 1.2,
+     "producto": "Macarrones Dia Al Diante 1 Kg",
+     "precio_envase": 1.2,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/arroz-pastas-y-legumbres/macarrones-espaguetis-y-pastas-secas/p/50973"
+    }
+   }
+  },
+  {
+   "id": "garbanzos",
+   "nombre": "Garbanzos cocidos",
+   "categoria": "Despensa",
+   "emoji": "🫘",
+   "unidad": "kg",
+   "ref": 0.4,
+   "ref_txt": "400 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.8,
+     "precio_base": 2.0,
+     "producto": "Garbanzo cocido Hacendado",
+     "precio_envase": 0.8,
+     "formato": "Tarro 0.57 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/26029/garbanzo-cocido-hacendado-tarro"
+    },
+    "Dia": {
+     "precio": 0.8,
+     "precio_base": 2.0,
+     "producto": "Garbanzos cocidos Dia Vegecampo 400 g",
+     "precio_envase": 0.8,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/arroz-pastas-y-legumbres/garbanzos-y-alubias/p/1232"
+    }
+   }
+  },
+  {
+   "id": "lentejas",
+   "nombre": "Lentejas secas",
+   "categoria": "Despensa",
+   "emoji": "🫘",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.75,
+     "precio_base": 1.75,
+     "producto": "Lenteja pardina Hacendado",
+     "precio_envase": 1.75,
+     "formato": "Paquete 1 kg",
+     "oferta": true,
+     "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete"
+    },
+    "Dia": {
+     "precio": 1.85,
+     "precio_base": 1.85,
+     "producto": "Lentejas pardinas Dia Vegecampo 1 Kg",
+     "precio_envase": 1.85,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/158"
+    }
+   }
+  },
+  {
+   "id": "tomate-triturado",
+   "nombre": "Tomate triturado",
+   "categoria": "Despensa",
+   "emoji": "🥫",
+   "unidad": "kg",
+   "ref": 0.8,
+   "ref_txt": "800 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.0,
+     "precio_base": 1.25,
+     "producto": "Tomate triturado Hacendado",
+     "precio_envase": 1.0,
+     "formato": "Bote 0.8 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/16043/tomate-triturado-hacendado-freir-bote"
+    },
+    "Dia": {
+     "precio": 1.0,
+     "precio_base": 1.25,
+     "producto": "Tomate triturado Dia Vegecampo 800 g",
+     "precio_envase": 1.0,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/13105"
+    }
+   }
+  },
+  {
+   "id": "tomate-frito",
+   "nombre": "Tomate frito",
+   "categoria": "Despensa",
+   "emoji": "🥫",
+   "unidad": "kg",
+   "ref": 0.4,
+   "ref_txt": "400 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.45,
+     "precio_base": 1.125,
+     "producto": "Tomate frito Hacendado",
+     "precio_envase": 1.35,
+     "formato": "Pack-3 1.2 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/17132/tomate-frito-hacendado-pack-3"
+    },
+    "Dia": {
+     "precio": 0.45,
+     "precio_base": 1.13,
+     "producto": "Tomate frito Dia Vegecampo 3 x 390 g",
+     "precio_envase": 1.32,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/aceites-salsas-y-especias/salsas-de-tomate-y-pasta/p/128657"
+    }
+   }
+  },
+  {
+   "id": "atun-aceite",
+   "nombre": "Atún en aceite de girasol",
+   "categoria": "Despensa",
+   "emoji": "🐟",
+   "unidad": "kg",
+   "ref": 0.24,
+   "ref_txt": "240 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.4,
+     "precio_base": 10.0,
+     "producto": "Atún en aceite de girasol Hacendado",
+     "precio_envase": 6.5,
+     "formato": "Lata 0.9 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/18086/atun-aceite-girasol-hacendado-lata"
+    },
+    "Dia": {
+     "precio": 2.4,
+     "precio_base": 10.0,
+     "producto": "Atún en aceite de girasol Dia Mari Marinera 650 g",
+     "precio_envase": 6.5,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/conservas-caldos-y-cremas/atun-y-bonito/p/138259"
+    }
+   }
+  },
+  {
+   "id": "azucar",
+   "nombre": "Azúcar blanco",
+   "categoria": "Despensa",
+   "emoji": "🍬",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.9,
+     "precio_base": 0.9,
+     "producto": "Azúcar blanco Hacendado",
+     "precio_envase": 0.9,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/19897/azucar-blanco-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.9,
+     "precio_base": 0.9,
+     "producto": "Azúcar blanco Dia 1 Kg",
+     "precio_envase": 0.9,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/bolleria-reposteria-y-azucar/azucar-miel-y-edulcorantes/p/81798"
+    }
+   }
+  },
+  {
+   "id": "sal",
+   "nombre": "Sal fina",
+   "categoria": "Despensa",
+   "emoji": "🧂",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.45,
+     "precio_base": 0.45,
+     "producto": "Sal fina Hacendado",
+     "precio_envase": 0.45,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/19731/sal-fina-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.45,
+     "precio_base": 0.45,
+     "producto": "Sal fina Dia 1 Kg",
+     "precio_envase": 0.45,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/aceites-salsas-y-especias/ajo-sal-y-pimienta/p/419"
+    }
+   }
+  },
+  {
+   "id": "harina",
+   "nombre": "Harina de trigo",
+   "categoria": "Despensa",
+   "emoji": "🌾",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.59,
+     "precio_base": 0.59,
+     "producto": "Harina de trigo grande Hacendado",
+     "precio_envase": 2.95,
+     "formato": "Paquete 5 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/29106/harina-trigo-grande-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 0.72,
+     "precio_base": 0.72,
+     "producto": "Harina de trigo El Molino de Dia 1 Kg",
+     "precio_envase": 0.72,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/bolleria-reposteria-y-azucar/harinas-y-levaduras/p/505"
+    }
+   }
+  },
+  {
+   "id": "cafe-molido",
+   "nombre": "Café molido natural",
+   "categoria": "Desayuno",
+   "emoji": "☕",
+   "unidad": "kg",
+   "ref": 0.25,
+   "ref_txt": "250 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.2,
+     "precio_base": 8.8,
+     "producto": "Café molido natural Hacendado",
+     "precio_envase": 4.4,
+     "formato": "Paquete 0.5 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/11178/cafe-molido-natural-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 2.25,
+     "precio_base": 8.98,
+     "producto": "Café molido natural Dia Cafetería 2 x 250 g",
+     "precio_envase": 4.49,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/cafe-cacao-e-infusiones/cafe-molido/p/218159"
+    }
+   }
+  },
+  {
+   "id": "cacao-polvo",
+   "nombre": "Cacao soluble",
+   "categoria": "Desayuno",
+   "emoji": "🍫",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.34,
+     "precio_base": 4.688,
+     "producto": "Cacao soluble instantáneo Hacendado",
+     "precio_envase": 3.75,
+     "formato": "Caja 0.8 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/20919/cacao-soluble-instantaneo-hacendado-caja"
+    },
+    "Dia": {
+     "precio": 2.19,
+     "precio_base": 4.39,
+     "producto": "Cacao soluble Dia Temptation 1.5 Kg",
+     "precio_envase": 6.59,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/cafe-cacao-e-infusiones/cacao-y-chocolate-a-la-taza/p/57965"
+    }
+   }
+  },
+  {
+   "id": "avena",
+   "nombre": "Copos de avena",
+   "categoria": "Desayuno",
+   "emoji": "🥣",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.81,
+     "precio_base": 1.625,
+     "producto": "Copos de avena Brüggen",
+     "precio_envase": 1.3,
+     "formato": "Caja 0.8 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/86341/copos-avena-bruggen-caja"
+    },
+    "Dia": {
+     "precio": 0.82,
+     "precio_base": 1.64,
+     "producto": "Copos de avena Gran Dia 500 g",
+     "precio_envase": 0.82,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/galletas-cereales-y-mermeladas/cereales-integrales-y-muesli/p/105429"
+    }
+   }
+  },
+  {
+   "id": "galletas-maria",
+   "nombre": "Galletas María",
+   "categoria": "Desayuno",
+   "emoji": "🍪",
+   "unidad": "kg",
+   "ref": 0.8,
+   "ref_txt": "800 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.35,
+     "precio_base": 1.688,
+     "producto": "Galletas María Hacendado",
+     "precio_envase": 1.35,
+     "formato": "Paquete 0.8 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/14102/galletas-maria-hacendado-paquete"
+    },
+    "Dia": {
+     "precio": 1.36,
+     "precio_base": 1.7,
+     "producto": "Galletas maría Dia Galleteca 200 g",
+     "precio_envase": 0.34,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/galletas-cereales-y-mermeladas/galletas-clasicas-y-digestive/p/302575"
+    }
+   }
+  },
+  {
+   "id": "platano",
+   "nombre": "Plátano de Canarias",
+   "categoria": "Fruta y verdura",
+   "emoji": "🍌",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.95,
+     "precio_base": 2.95,
+     "producto": "Plátano de Canarias IGP",
+     "precio_envase": 0.47,
+     "formato": "Pieza 0.16 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
+    },
+    "Dia": {
+     "precio": 3.2,
+     "precio_base": 3.2,
+     "producto": "Plátano de canarias 1 Kg aprox.",
+     "precio_envase": 3.2,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/frutas/platanos-y-uvas/p/11468"
+    }
+   }
+  },
+  {
+   "id": "manzana-golden",
+   "nombre": "Manzana golden",
+   "categoria": "Fruta y verdura",
+   "emoji": "🍏",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.8,
+     "precio_base": 1.8,
+     "producto": "Manzanas Golden",
+     "precio_envase": 2.79,
+     "formato": "1.55 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/3269/manzanas-golden-bolsa"
+    },
+    "Dia": {
+     "precio": 1.49,
+     "precio_base": 1.49,
+     "producto": "Manzana Golden 1 Kg",
+     "precio_envase": 1.49,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/frutas/manzanas-y-peras/p/171233"
+    }
+   }
+  },
+  {
+   "id": "naranja",
+   "nombre": "Naranjas",
+   "categoria": "Fruta y verdura",
+   "emoji": "🍊",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.95,
+     "precio_base": 0.95,
+     "producto": "Naranjas",
+     "precio_envase": 4.75,
+     "formato": "Malla 5 kg",
+     "oferta": true,
+     "url": "https://tienda.mercadona.es/product/3485/naranjas-malla"
+    },
+    "Dia": {
+     "precio": 1.12,
+     "precio_base": 1.12,
+     "producto": "Naranja malla 4 Kg",
+     "precio_envase": 4.49,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/frutas/naranjas-mandarinas-y-limones/p/13627"
+    }
+   }
+  },
+  {
+   "id": "tomate",
+   "nombre": "Tomate de ensalada",
+   "categoria": "Fruta y verdura",
+   "emoji": "🍅",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.7,
+     "precio_base": 2.7,
+     "producto": "Tomate ensalada",
+     "precio_envase": 0.59,
+     "formato": "Pieza 0.22 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
+    },
+    "Dia": {
+     "precio": 2.89,
+     "precio_base": 2.89,
+     "producto": "Tomate ensalada granel 1 Kg aprox.",
+     "precio_envase": 2.89,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/110"
+    }
+   }
+  },
+  {
+   "id": "patata",
+   "nombre": "Patatas",
+   "categoria": "Fruta y verdura",
+   "emoji": "🥔",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.06,
+     "precio_base": 1.06,
+     "producto": "Patatas",
+     "precio_envase": 5.3,
+     "formato": "Malla 5 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/69099/patatas-malla"
+    },
+    "Dia": {
+     "precio": 1.12,
+     "precio_base": 1.12,
+     "producto": "Patatas 4 Kg",
+     "precio_envase": 4.49,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356"
+    }
+   }
+  },
+  {
+   "id": "cebolla",
+   "nombre": "Cebollas",
+   "categoria": "Fruta y verdura",
+   "emoji": "🧅",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.5,
+     "precio_base": 1.5,
+     "producto": "Cebollas",
+     "precio_envase": 3.0,
+     "formato": "Malla 2 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/69079/cebollas-malla"
+    },
+    "Dia": {
+     "precio": 1.0,
+     "precio_base": 1.0,
+     "producto": "Cebolla malla 1 kg",
+     "precio_envase": 1.0,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/verduras/ajos-cebollas-y-puerros/p/11459"
+    }
+   }
+  },
+  {
+   "id": "zanahoria",
+   "nombre": "Zanahorias",
+   "categoria": "Fruta y verdura",
+   "emoji": "🥕",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 1.2,
+     "precio_base": 1.2,
+     "producto": "Zanahorias",
+     "precio_envase": 1.2,
+     "formato": "Paquete 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/69586/zanahorias-paquete"
+    },
+    "Dia": {
+     "precio": 1.19,
+     "precio_base": 1.19,
+     "producto": "Zanahoria 1 Kg",
+     "precio_envase": 1.19,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/11421"
+    }
+   }
+  },
+  {
+   "id": "pechuga-pollo",
+   "nombre": "Pechuga de pollo",
+   "categoria": "Carne",
+   "emoji": "🍗",
+   "unidad": "kg",
+   "ref": 1,
+   "ref_txt": "1 kg",
+   "precios": {
+    "Mercadona": {
+     "precio": 6.1,
+     "precio_base": 6.1,
+     "producto": "Pechugas de pollo enteras congeladas",
+     "precio_envase": 7.32,
+     "formato": "Paquete 1.2 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/30006/pechugas-pollo-enteras-congeladas-paquete"
+    },
+    "Dia": {
+     "precio": 6.09,
+     "precio_base": 6.09,
+     "producto": "Pechugas enteras de pollo Selección de Dia 750 g aprox.",
+     "precio_envase": 4.57,
+     "formato": "",
+     "oferta": true,
+     "url": "https://www.dia.es/carnes/pollo/p/17936"
+    }
+   }
+  },
+  {
+   "id": "carne-picada",
+   "nombre": "Carne picada mixta",
+   "categoria": "Carne",
+   "emoji": "🥩",
+   "unidad": "kg",
+   "ref": 0.5,
+   "ref_txt": "500 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 4.0,
+     "precio_base": 8.0,
+     "producto": "Preparado de carne picada vacuno y cerdo",
+     "precio_envase": 8.0,
+     "formato": "Bandeja 1 kg",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/3453/preparado-carne-picada-vacuno-cerdo-bandeja"
+    },
+    "Dia": {
+     "precio": 4.16,
+     "precio_base": 8.32,
+     "producto": "Carne picada de vacuno y cerdo Selección de Dia 900 g",
+     "precio_envase": 7.49,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/carnes/vacuno/p/261242"
+    }
+   }
+  },
+  {
+   "id": "merluza-cong",
+   "nombre": "Merluza congelada",
+   "categoria": "Pescado",
+   "emoji": "🐟",
+   "unidad": "kg",
+   "ref": 0.6,
+   "ref_txt": "600 g",
+   "precios": {
+    "Mercadona": {
+     "precio": 5.15,
+     "precio_base": 8.584,
+     "producto": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
+     "precio_envase": 5.15,
+     "formato": "Paquete",
+     "oferta": true,
+     "url": "https://tienda.mercadona.es/product/62228/filetes-merluza-cabo-sin-piel-hacendado-ultracongelados-paquete"
+    },
+    "Dia": {
+     "precio": 5.6,
+     "precio_base": 9.33,
+     "producto": "Filetes de merluza del cabo sin piel MSC Dia Mari Marinera 600 g",
+     "precio_envase": 5.6,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/congelados-y-helados/pescado-y-marisco/p/72170"
+    }
+   }
+  },
+  {
+   "id": "agua",
+   "nombre": "Agua mineral",
+   "categoria": "Bebidas",
+   "emoji": "💧",
+   "unidad": "L",
+   "ref": 1.5,
+   "ref_txt": "1.5 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.18,
+     "precio_base": 0.119,
+     "producto": "Agua mineral grande Aguadoy",
+     "precio_envase": 0.95,
+     "formato": "Garrafa 8 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/28482/agua-mineral-grande-aguadoy-mineralizacion-debil-garrafa"
+    },
+    "Dia": {
+     "precio": 0.21,
+     "precio_base": 0.14,
+     "producto": "Agua mineral Dia 5 L",
+     "precio_envase": 0.68,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/agua-y-refrescos/agua/p/26996"
+    }
+   }
+  },
+  {
+   "id": "refresco-cola",
+   "nombre": "Refresco de cola",
+   "categoria": "Bebidas",
+   "emoji": "🥤",
+   "unidad": "L",
+   "ref": 2,
+   "ref_txt": "2 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.8,
+     "precio_base": 0.4,
+     "producto": "Refresco cola Hacendado",
+     "precio_envase": 0.8,
+     "formato": "Botella 2 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/21726/refresco-cola-hacendado-botella"
+    },
+    "Dia": {
+     "precio": 0.8,
+     "precio_base": 0.4,
+     "producto": "Refresco de cola Dia Hola Cola 2 L",
+     "precio_envase": 0.8,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/agua-y-refrescos/cola/p/10065"
+    }
+   }
+  },
+  {
+   "id": "cerveza",
+   "nombre": "Cerveza lager",
+   "categoria": "Bebidas",
+   "emoji": "🍺",
+   "unidad": "L",
+   "ref": 0.33,
+   "ref_txt": "330 ml",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.3,
+     "precio_base": 0.91,
+     "producto": "Cerveza Clásica Steinburg",
+     "precio_envase": 3.6,
+     "formato": "Pack-12 3.96 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/66462/cerveza-clasica-steinburg-pack-12"
+    },
+    "Dia": {
+     "precio": 0.3,
+     "precio_base": 0.91,
+     "producto": "Cerveza clásica Dia Ramblers pack 24 x 33 cl",
+     "precio_envase": 7.2,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/cervezas-vinos-y-licores/cervezas/p/127641"
+    }
+   }
+  },
+  {
+   "id": "papel-higienico",
+   "nombre": "Papel higiénico",
+   "categoria": "Hogar",
+   "emoji": "🧻",
+   "unidad": "ud",
+   "ref": 12,
+   "ref_txt": "12 uds",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.4,
+     "precio_base": 0.2,
+     "producto": "Papel higiénico doble hoja Bosque Verde",
+     "precio_envase": 2.4,
+     "formato": "Paquete 1 ud",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/47835/papel-higienico-doble-hoja-bosque-verde-paquete"
+    },
+    "Dia": {
+     "precio": 2.4,
+     "precio_base": 0.2,
+     "producto": "Papel higiénico Dia La Llama 12 unidades",
+     "precio_envase": 2.4,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/limpieza-y-hogar/papel-higienico-cocina-y-servilletas/p/276676"
+    }
+   }
+  },
+  {
+   "id": "detergente",
+   "nombre": "Detergente líquido ropa",
+   "categoria": "Hogar",
+   "emoji": "🧺",
+   "unidad": "ud",
+   "ref": 40,
+   "ref_txt": "40 uds",
+   "precios": {
+    "Mercadona": {
+     "precio": 2.36,
+     "precio_base": 0.059,
+     "producto": "Detergente ropa jabón natural de Marsella Bosque Verde líquido",
+     "precio_envase": 3.5,
+     "formato": "Botella 3 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/18795/detergente-ropa-jabon-natural-marsella-bosque-verde-liquido-botella"
+    },
+    "Dia": {
+     "precio": 3.6,
+     "precio_base": 0.09,
+     "producto": "Detergente líquido marsella Dia Super Paco 61 lavados",
+     "precio_envase": 5.45,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/limpieza-y-hogar/detergentes/p/273998"
+    }
+   }
+  },
+  {
+   "id": "lavavajillas",
+   "nombre": "Lavavajillas a mano",
+   "categoria": "Hogar",
+   "emoji": "🧽",
+   "unidad": "L",
+   "ref": 1,
+   "ref_txt": "1 L",
+   "precios": {
+    "Mercadona": {
+     "precio": 0.89,
+     "precio_base": 0.885,
+     "producto": "Lavavajillas a mano Bosque Verde",
+     "precio_envase": 1.15,
+     "formato": "Botella 1.3 l",
+     "oferta": false,
+     "url": "https://tienda.mercadona.es/product/42441/lavavajillas-mano-bosque-verde-botella"
+    },
+    "Dia": {
+     "precio": 1.45,
+     "precio_base": 1.45,
+     "producto": "Lavavajillas Flota 1,1 L",
+     "precio_envase": 1.59,
+     "formato": "",
+     "oferta": false,
+     "url": "https://www.dia.es/limpieza-y-hogar/lavavajillas/p/151954"
+    }
+   }
+  }
+ ]
+}
