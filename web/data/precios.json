@@ -1,15 +1,16 @@
 {
- "actualizado": "2026-12-03T15:31:00+00:00",
+ "actualizado": "2026-12-03T15:50:54+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-03T15:31:00+00:00",
+   "actualizado": "2026-12-03T15:50:54+00:00",
    "productos": 40,
    "ok": true
   },
   "Dia": {
    "actualizado": "2026-12-03T15:31:00+00:00",
    "productos": 40,
-   "ok": true
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   }
  },
  "nota": "Precios normalizados a la cantidad de referencia de cada producto (opción más barata que cumple los filtros).",
