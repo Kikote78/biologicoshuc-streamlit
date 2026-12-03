@@ -57,6 +57,7 @@ jobs:
   publicar:
     # Fase aparte: GitHub tarda unos segundos en dejar visible el paquete subido.
     needs: construir
+    if: always() && needs.construir.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
