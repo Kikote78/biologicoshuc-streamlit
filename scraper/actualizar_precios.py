@@ -223,8 +223,18 @@ def main() -> int:
         "unidad": it["unidad"], "ref": it["ref"], "ref_txt": etiqueta_ref(it), "precios": {},
     } for it in catalogo]
 
-    estado_tiendas = {}
+    # TIENDAS=Mercadona,Dia limita qué tiendas se descargan; las demás conservan sus datos y su estado.
+    elegidas = {t.strip().lower() for t in os.environ.get("TIENDAS", "").split(",") if t.strip()}
+    estado_tiendas, fallidas = {}, []
     for tienda in TIENDAS:
+        if elegidas and tienda.nombre.lower() not in elegidas:
+            if tienda.nombre in previo.get("tiendas", {}):
+                estado_tiendas[tienda.nombre] = previo["tiendas"][tienda.nombre]
+            for prod in productos:
+                anterior = previo_por_id.get(prod["id"], {}).get("precios", {}).get(tienda.nombre)
+                if anterior:
+                    prod["precios"][tienda.nombre] = anterior
+            continue
         ok = 0
         try:
             for it, prod in zip(catalogo, productos):
@@ -236,6 +246,7 @@ def main() -> int:
             print(f"{tienda.nombre}: {ok}/{len(catalogo)} productos encontrados")
         except Exception as e:  # noqa: BLE001  — si una tienda falla, conservamos sus datos previos
             print(f"{tienda.nombre} FALLÓ: {e}. Se conservan los precios anteriores.", file=sys.stderr)
+            fallidas.append(tienda.nombre)
             prev_estado = previo.get("tiendas", {}).get(tienda.nombre, {})
             estado_tiendas[tienda.nombre] = {**prev_estado, "ok": False, "error": str(e)[:200]}
             for prod in productos:
@@ -249,7 +260,7 @@ def main() -> int:
 
     SALIDA.parent.mkdir(parents=True, exist_ok=True)
     SALIDA.write_text(json.dumps({
-        "actualizado": ahora, "tiendas": estado_tiendas,
+        "actualizado": max((v.get("actualizado", "") for v in estado_tiendas.values()), default=ahora), "tiendas": estado_tiendas,
         "nota": "Precios normalizados a la cantidad de referencia de cada producto (opción más barata que cumple los filtros).",
         "productos": productos,
     }, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -264,6 +275,9 @@ def main() -> int:
             hist[p["id"]][t] = serie[-DIAS_HISTORIAL:]
     HISTORIAL.write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"OK → {SALIDA.relative_to(RAIZ)}")
+    if fallidas:
+        print(f"Tiendas con error: {', '.join(fallidas)}", file=sys.stderr)
+        return 2
     return 0
 
 

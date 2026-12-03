@@ -217,9 +217,11 @@
 
   function pie() {
     const d = estado.datos;
-    const estadoT = d ? Object.entries(d.tiendas).filter(([, v]) => v.ok === false).map(([t]) => t) : [];
+    const viejas = d ? Object.entries(d.tiendas)
+      .filter(([, v]) => v.ok === false || !v.actualizado || Date.now() - new Date(v.actualizado) > 36 * 3600e3)
+      .map(([t, v]) => `${t} (${v.actualizado ? L.haceCuanto(v.actualizado) : "sin fecha"})`) : [];
     return `${estado.error ? `<p class="aviso" style="opacity:1;color:#f0b9a5">${esc(estado.error)}</p>` : ""}
-      ${estadoT.length ? `<p class="aviso" style="opacity:1;color:#f0b9a5">${esc(estadoT.join(", "))}: la última actualización falló; se muestran sus precios anteriores.</p>` : ""}
+      ${viejas.length ? `<p class="aviso" style="opacity:1;color:#f0b9a5">Precios sin actualizar: ${esc(viejas.join(", "))}. Se muestran los últimos disponibles.</p>` : ""}
       <p class="aviso">Cada precio es la opción más barata de esa tienda para la cantidad indicada (p. ej. 1 L de leche), calculada con su precio por litro, kilo o unidad. Mercadona: almacén de Madrid. Dia: código postal 28041. Los precios pueden variar según tu zona.</p>
       <p class="micro lema">Cada céntimo cuenta</p>`;
   }
