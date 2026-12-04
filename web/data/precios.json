@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T16:23:28+00:00",
+ "actualizado": "2026-12-04T05:43:46+00:00",
  "tiendas": {
   "Mercadona": {
    "actualizado": "2026-12-03T16:23:28+00:00",
@@ -7,7 +7,7 @@
    "ok": true
   },
   "Dia": {
-   "actualizado": "2026-12-03T16:20:37+00:00",
+   "actualizado": "2026-12-04T05:43:46+00:00",
    "productos": 40,
    "ok": true
   }
@@ -729,10 +729,10 @@
      "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
     },
     "Dia": {
-     "precio": 3.2,
-     "precio_base": 3.2,
+     "precio": 2.95,
+     "precio_base": 2.95,
      "producto": "Plátano de canarias 1 Kg aprox.",
-     "precio_envase": 3.2,
+     "precio_envase": 2.95,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/frutas/platanos-y-uvas/p/11468"
