@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-04T05:43:46+00:00",
+ "actualizado": "2026-12-04T14:02:08+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-03T16:23:28+00:00",
+   "actualizado": "2026-12-04T14:02:08+00:00",
    "productos": 40,
    "ok": true
   },
@@ -836,12 +836,12 @@
    "ref_txt": "1 kg",
    "precios": {
     "Mercadona": {
-     "precio": 1.06,
-     "precio_base": 1.06,
+     "precio": 0.86,
+     "precio_base": 0.86,
      "producto": "Patatas",
-     "precio_envase": 5.3,
+     "precio_envase": 4.3,
      "formato": "Malla 5 kg",
-     "oferta": false,
+     "oferta": true,
      "url": "https://tienda.mercadona.es/product/69099/patatas-malla"
     },
     "Dia": {
@@ -1097,10 +1097,10 @@
    "ref_txt": "12 uds",
    "precios": {
     "Mercadona": {
-     "precio": 2.4,
-     "precio_base": 0.2,
+     "precio": 2.46,
+     "precio_base": 0.205,
      "producto": "Papel higiénico doble hoja Bosque Verde",
-     "precio_envase": 2.4,
+     "precio_envase": 2.45,
      "formato": "Paquete 1 ud",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/47835/papel-higienico-doble-hoja-bosque-verde-paquete"
