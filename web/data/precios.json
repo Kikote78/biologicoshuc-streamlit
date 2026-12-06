@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-06T05:43:46+00:00",
+ "actualizado": "2026-12-06T14:30:28+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-05T14:28:57+00:00",
+   "actualizado": "2026-12-06T14:30:28+00:00",
    "productos": 40,
    "ok": true
   },
@@ -227,13 +227,13 @@
    "ref_txt": "1 L",
    "precios": {
     "Mercadona": {
-     "precio": 3.5,
-     "precio_base": 3.5,
+     "precio": 3.67,
+     "precio_base": 3.667,
      "producto": "Aceite de oliva virgen extra Hacendado",
-     "precio_envase": 17.5,
-     "formato": "Garrafa 5 l",
-     "oferta": false,
-     "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa"
+     "precio_envase": 11.0,
+     "formato": "Garrafa 3 l",
+     "oferta": true,
+     "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa"
     },
     "Dia": {
      "precio": 3.9,
@@ -723,8 +723,8 @@
      "precio": 2.95,
      "precio_base": 2.95,
      "producto": "Plátano de Canarias IGP",
-     "precio_envase": 0.47,
-     "formato": "Pieza 0.16 kg",
+     "precio_envase": 0.44,
+     "formato": "Pieza 0.15 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
     },
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.59,
-     "formato": "Pieza 0.22 kg",
+     "precio_envase": 0.62,
+     "formato": "Pieza 0.23 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
