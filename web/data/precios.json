@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T14:30:28+00:00",
+ "actualizado": "2026-12-07T05:43:52+00:00",
  "tiendas": {
   "Mercadona": {
    "actualizado": "2026-12-06T14:30:28+00:00",
@@ -7,7 +7,7 @@
    "ok": true
   },
   "Dia": {
-   "actualizado": "2026-12-06T05:43:46+00:00",
+   "actualizado": "2026-12-07T05:43:52+00:00",
    "productos": 40,
    "ok": true
   }
@@ -816,10 +816,10 @@
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
     "Dia": {
-     "precio": 2.89,
-     "precio_base": 2.89,
+     "precio": 2.69,
+     "precio_base": 2.69,
      "producto": "Tomate ensalada granel 1 Kg aprox.",
-     "precio_envase": 2.89,
+     "precio_envase": 2.69,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/110"
