@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-08T05:43:40+00:00",
+ "actualizado": "2026-12-08T16:52:30+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-07T17:13:28+00:00",
+   "actualizado": "2026-12-08T16:52:30+00:00",
    "productos": 40,
    "ok": true
   },
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.62,
-     "formato": "Pieza 0.23 kg",
+     "precio_envase": 0.59,
+     "formato": "Pieza 0.22 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
