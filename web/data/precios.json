@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T17:13:28+00:00",
+ "actualizado": "2026-12-08T05:43:40+00:00",
  "tiendas": {
   "Mercadona": {
    "actualizado": "2026-12-07T17:13:28+00:00",
@@ -7,7 +7,7 @@
    "ok": true
   },
   "Dia": {
-   "actualizado": "2026-12-07T05:43:52+00:00",
+   "actualizado": "2026-12-08T05:43:40+00:00",
    "productos": 40,
    "ok": true
   }
@@ -410,10 +410,10 @@
      "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete"
     },
     "Dia": {
-     "precio": 1.85,
-     "precio_base": 1.85,
+     "precio": 1.75,
+     "precio_base": 1.75,
      "producto": "Lentejas pardinas Dia Vegecampo 1 Kg",
-     "precio_envase": 1.85,
+     "precio_envase": 1.75,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/arroz-pastas-y-legumbres/lentejas/p/158"
