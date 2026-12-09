@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T16:52:30+00:00",
+ "actualizado": "2026-12-09T05:43:44+00:00",
  "tiendas": {
   "Mercadona": {
    "actualizado": "2026-12-08T16:52:30+00:00",
@@ -7,7 +7,7 @@
    "ok": true
   },
   "Dia": {
-   "actualizado": "2026-12-08T05:43:40+00:00",
+   "actualizado": "2026-12-09T05:43:44+00:00",
    "productos": 40,
    "ok": true
   }
@@ -758,10 +758,10 @@
      "url": "https://tienda.mercadona.es/product/3269/manzanas-golden-bolsa"
     },
     "Dia": {
-     "precio": 1.49,
-     "precio_base": 1.49,
+     "precio": 1.99,
+     "precio_base": 1.99,
      "producto": "Manzana Golden 1 Kg",
-     "precio_envase": 1.49,
+     "precio_envase": 1.99,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/frutas/manzanas-y-peras/p/171233"
@@ -816,10 +816,10 @@
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
     "Dia": {
-     "precio": 2.69,
-     "precio_base": 2.69,
+     "precio": 1.85,
+     "precio_base": 1.85,
      "producto": "Tomate ensalada granel 1 Kg aprox.",
-     "precio_envase": 2.69,
+     "precio_envase": 1.85,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/verduras/tomates-pimientos-y-pepinos/p/110"
@@ -845,10 +845,10 @@
      "url": "https://tienda.mercadona.es/product/69099/patatas-malla"
     },
     "Dia": {
-     "precio": 1.12,
-     "precio_base": 1.12,
+     "precio": 0.75,
+     "precio_base": 0.75,
      "producto": "Patatas 4 Kg",
-     "precio_envase": 4.49,
+     "precio_envase": 2.99,
      "formato": "",
      "oferta": false,
      "url": "https://www.dia.es/verduras/patatas-y-zanahorias/p/296356"
@@ -932,13 +932,13 @@
      "url": "https://tienda.mercadona.es/product/30006/pechugas-pollo-enteras-congeladas-paquete"
     },
     "Dia": {
-     "precio": 6.09,
-     "precio_base": 6.09,
-     "producto": "Pechugas enteras de pollo Selección de Dia 750 g aprox.",
-     "precio_envase": 4.57,
+     "precio": 6.69,
+     "precio_base": 6.69,
+     "producto": "Pechuga de pollo entera formato familiar Selección de Dia 1.25 Kg aprox.",
+     "precio_envase": 8.36,
      "formato": "",
-     "oferta": true,
-     "url": "https://www.dia.es/carnes/pollo/p/17936"
+     "oferta": false,
+     "url": "https://www.dia.es/carnes/pollo/p/261371"
     }
    }
   },
