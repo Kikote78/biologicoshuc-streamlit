@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-11T05:43:42+00:00",
+ "actualizado": "2026-12-11T22:06:08+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-10T20:59:22+00:00",
+   "actualizado": "2026-12-11T22:06:08+00:00",
    "productos": 40,
    "ok": true
   },
@@ -232,7 +232,7 @@
      "producto": "Aceite de oliva virgen extra Hacendado",
      "precio_envase": 11.0,
      "formato": "Garrafa 3 l",
-     "oferta": false,
+     "oferta": true,
      "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa"
     },
     "Dia": {
@@ -986,7 +986,7 @@
      "producto": "Filetes de merluza del Cabo sin piel Hacendado ultracongelados",
      "precio_envase": 5.15,
      "formato": "Paquete",
-     "oferta": false,
+     "oferta": true,
      "url": "https://tienda.mercadona.es/product/62228/filetes-merluza-cabo-sin-piel-hacendado-ultracongelados-paquete"
     },
     "Dia": {
