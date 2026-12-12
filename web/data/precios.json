@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T22:06:08+00:00",
+ "actualizado": "2026-12-12T05:44:56+00:00",
  "tiendas": {
   "Mercadona": {
    "actualizado": "2026-12-11T22:06:08+00:00",
@@ -7,7 +7,7 @@
    "ok": true
   },
   "Dia": {
-   "actualizado": "2026-12-11T05:43:42+00:00",
+   "actualizado": "2026-12-12T05:44:56+00:00",
    "productos": 40,
    "ok": true
   }
@@ -673,7 +673,7 @@
     "Dia": {
      "precio": 0.82,
      "precio_base": 1.64,
-     "producto": "Copos de avena Gran Dia 500 g",
+     "producto": "Copos de avena 100% integral Gran Dia 500 g",
      "precio_envase": 0.82,
      "formato": "",
      "oferta": false,
@@ -1050,11 +1050,11 @@
     "Dia": {
      "precio": 0.8,
      "precio_base": 0.4,
-     "producto": "Refresco de cola Dia Hola Cola 2 L",
-     "precio_envase": 0.8,
+     "producto": "Refresco de cola Dia Hola Cola pack 4 x 2 L",
+     "precio_envase": 3.2,
      "formato": "",
      "oferta": false,
-     "url": "https://www.dia.es/agua-y-refrescos/cola/p/10065"
+     "url": "https://www.dia.es/agua-y-refrescos/cola/p/10065P4"
     }
    }
   },
