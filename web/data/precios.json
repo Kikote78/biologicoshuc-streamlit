@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-14T05:44:54+00:00",
+ "actualizado": "2026-12-14T22:53:50+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-13T20:02:14+00:00",
+   "actualizado": "2026-12-14T22:53:50+00:00",
    "productos": 40,
    "ok": true
   },
@@ -720,10 +720,10 @@
    "ref_txt": "1 kg",
    "precios": {
     "Mercadona": {
-     "precio": 2.95,
-     "precio_base": 2.95,
+     "precio": 2.75,
+     "precio_base": 2.75,
      "producto": "Plátano de Canarias IGP",
-     "precio_envase": 0.47,
+     "precio_envase": 0.44,
      "formato": "Pieza 0.16 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/3819/platano-canarias-igp-pieza"
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.59,
-     "formato": "Pieza 0.22 kg",
+     "precio_envase": 0.62,
+     "formato": "Pieza 0.23 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
