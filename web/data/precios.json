@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-15T05:44:50+00:00",
+ "actualizado": "2026-12-16T01:21:02+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-14T22:53:50+00:00",
+   "actualizado": "2026-12-16T01:21:02+00:00",
    "productos": 40,
    "ok": true
   },
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.62,
-     "formato": "Pieza 0.23 kg",
+     "precio_envase": 0.65,
+     "formato": "Pieza 0.24 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
@@ -1068,10 +1068,10 @@
    "ref_txt": "330 ml",
    "precios": {
     "Mercadona": {
-     "precio": 0.3,
-     "precio_base": 0.91,
+     "precio": 0.31,
+     "precio_base": 0.94,
      "producto": "Cerveza Clásica Steinburg",
-     "precio_envase": 3.6,
+     "precio_envase": 3.72,
      "formato": "Pack-12 3.96 l",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/66462/cerveza-clasica-steinburg-pack-12"
