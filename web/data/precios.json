@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T01:21:02+00:00",
+ "actualizado": "2026-12-16T16:05:21+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-16T01:21:02+00:00",
+   "actualizado": "2026-12-16T16:05:21+00:00",
    "productos": 40,
    "ok": true
   },
@@ -227,13 +227,13 @@
    "ref_txt": "1 L",
    "precios": {
     "Mercadona": {
-     "precio": 3.67,
-     "precio_base": 3.667,
+     "precio": 3.4,
+     "precio_base": 3.4,
      "producto": "Aceite de oliva virgen extra Hacendado",
-     "precio_envase": 11.0,
-     "formato": "Garrafa 3 l",
+     "precio_envase": 17.0,
+     "formato": "Garrafa 5 l",
      "oferta": true,
-     "url": "https://tienda.mercadona.es/product/4717/aceite-oliva-virgen-extra-hacendado-garrafa"
+     "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa"
     },
     "Dia": {
      "precio": 3.8,
