@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-16T16:05:21+00:00",
+ "actualizado": "2026-12-17T11:46:20+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-16T16:05:21+00:00",
+   "actualizado": "2026-12-17T11:46:20+00:00",
    "productos": 40,
    "ok": true
   },
@@ -232,7 +232,7 @@
      "producto": "Aceite de oliva virgen extra Hacendado",
      "precio_envase": 17.0,
      "formato": "Garrafa 5 l",
-     "oferta": true,
+     "oferta": false,
      "url": "https://tienda.mercadona.es/product/14727/aceite-oliva-virgen-extra-hacendado-garrafa"
     },
     "Dia": {
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.65,
-     "formato": "Pieza 0.24 kg",
+     "precio_envase": 0.68,
+     "formato": "Pieza 0.25 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
