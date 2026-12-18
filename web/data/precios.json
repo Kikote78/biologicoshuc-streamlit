@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-17T11:46:20+00:00",
+ "actualizado": "2026-12-18T11:27:19+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-17T11:46:20+00:00",
+   "actualizado": "2026-12-18T11:27:19+00:00",
    "productos": 40,
    "ok": true
   },
@@ -111,12 +111,12 @@
    "ref_txt": "250 g",
    "precios": {
     "Mercadona": {
-     "precio": 2.05,
-     "precio_base": 8.2,
+     "precio": 1.95,
+     "precio_base": 7.8,
      "producto": "Mantequilla sin sal añadida Hacendado",
-     "precio_envase": 2.05,
+     "precio_envase": 1.95,
      "formato": "Pastilla 0.25 kg",
-     "oferta": false,
+     "oferta": true,
      "url": "https://tienda.mercadona.es/product/20716/mantequilla-sin-sal-anadida-hacendado-pastilla"
     },
     "Dia": {
@@ -865,12 +865,12 @@
    "ref_txt": "1 kg",
    "precios": {
     "Mercadona": {
-     "precio": 1.5,
-     "precio_base": 1.5,
+     "precio": 1.4,
+     "precio_base": 1.4,
      "producto": "Cebollas",
-     "precio_envase": 3.0,
+     "precio_envase": 2.8,
      "formato": "Malla 2 kg",
-     "oferta": false,
+     "oferta": true,
      "url": "https://tienda.mercadona.es/product/69079/cebollas-malla"
     },
     "Dia": {
