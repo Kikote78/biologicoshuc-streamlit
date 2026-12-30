@@ -1,8 +1,8 @@
 {
- "actualizado": "2026-12-29T13:41:14+00:00",
+ "actualizado": "2026-12-30T12:56:32+00:00",
  "tiendas": {
   "Mercadona": {
-   "actualizado": "2026-12-29T13:41:14+00:00",
+   "actualizado": "2026-12-30T12:56:32+00:00",
    "productos": 40,
    "ok": true
   },
@@ -406,7 +406,7 @@
      "producto": "Lenteja pardina Hacendado",
      "precio_envase": 1.75,
      "formato": "Paquete 1 kg",
-     "oferta": true,
+     "oferta": false,
      "url": "https://tienda.mercadona.es/product/5330/lenteja-pardina-hacendado-categoria-extra-paquete"
     },
     "Dia": {
@@ -810,8 +810,8 @@
      "precio": 2.7,
      "precio_base": 2.7,
      "producto": "Tomate ensalada",
-     "precio_envase": 0.59,
-     "formato": "Pieza 0.22 kg",
+     "precio_envase": 0.57,
+     "formato": "Pieza 0.21 kg",
      "oferta": false,
      "url": "https://tienda.mercadona.es/product/69937/tomate-ensalada-pieza"
     },
